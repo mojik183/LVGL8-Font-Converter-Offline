@@ -1,0 +1,8 @@
+{
+  "name": "lvgl-font-converter-engine",
+  "private": true,
+  "description": "Pinned local lv_font_conv engine for the desktop application",
+  "dependencies": {
+    "lv_font_conv": "1.5.3"
+  }
+}
