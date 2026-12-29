@@ -117,3 +117,4 @@ build_windows.bat
 The application scaffold is provided as an implementation starter. The
 `lv_font_conv` engine is a separate upstream project; retain its license and
 notices when redistributing it. See https://github.com/lvgl/lv_font_conv.
+AI Assitant : OpenAI Chatgpt 
